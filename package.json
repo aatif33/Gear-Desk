@@ -1,0 +1,26 @@
+{
+  "name": "geardesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test test/gear.test.js",
+    "demo": "node server/index.js --demo",
+    "test:mongo": "node test/gear.test.js --mongo"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^6.22.0",
+    "mongodb-memory-server-core": "^10.4.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^7.3.8"
+  },
+  "devDependencies": {
+    "mingo": "^7.2.8",
+    "prettier": "^3.10.3"
+  }
+}
